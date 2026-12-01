@@ -1,17 +1,19 @@
-# Alexander Ezequiel Rosa Farías
+![Alexander Ezequiel Rosa Farías](./assets/portada.svg)
 
-Estudio Ingeniería en Informática. Mis proyectos combinan programación concurrente en Java y desarrollo web con JavaScript.
+**¡Hola! Soy Alexander.** Estudio Ingeniería en Informática y disfruto explorar cómo se coordinan los hilos en Java y cómo una aplicación web puede resolver algo cotidiano.
 
-## Proyectos destacados
+## 🚀 Proyectos destacados
 
-### Sistemas Operativos · Simulación concurrente en Java
+### ⚙️ Sistemas Operativos · Simulación concurrente
 
-Trabajo académico que explora cómo coordinar varios hilos en una simulación con un reloj compartido. El repositorio documenta la arquitectura, los problemas de sincronización y los resultados de distintas ejecuciones.
+¿Cómo se coordinan varios hilos cuando todos dependen del mismo reloj? Este trabajo académico explora esa pregunta con una simulación en Java. El repositorio incluye la arquitectura, los problemas de sincronización y capturas de distintas ejecuciones.
 
-[Ver código y documentación](https://github.com/AlexanderRosaFa/SO_Obligatorio_2026)
+**Java** · **Concurrencia** · **Sincronización**  
+[Ver código y documentación ↗](https://github.com/AlexanderRosaFa/SO_Obligatorio_2026)
 
-### Mi Calendario Escolar · Aplicación web instalable
+### 📅 Mi Calendario Escolar · App web instalable
 
-Calendario semanal para organizar clases, materias y objetivos. Es una aplicación web progresiva hecha con asistencia de IA, usando JavaScript y Vite.
+Una vista semanal para organizar clases, materias y objetivos desde el navegador o el celular. Es una aplicación web progresiva hecha con asistencia de IA.
 
-[Probar la aplicación](https://pepe-chi-taupe.vercel.app/) · [Ver código](https://github.com/AlexanderRosaFa/Calendario-Hecho-Con-IA)
+**JavaScript** · **Vite** · **PWA**  
+[**▶ Probar la demo**](https://pepe-chi-taupe.vercel.app/) · [Ver código ↗](https://github.com/AlexanderRosaFa/Calendario-Hecho-Con-IA)
