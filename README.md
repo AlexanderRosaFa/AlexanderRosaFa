@@ -1,16 +1,17 @@
-## Hi there 👋
+# Alexander Ezequiel Rosa Farías
 
-<!--
-**AlexanderRosaFa/AlexanderRosaFa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudio Ingeniería en Informática. Mis proyectos combinan programación concurrente en Java y desarrollo web con JavaScript.
 
-Here are some ideas to get you started:
+## Proyectos destacados
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Sistemas Operativos · Simulación concurrente en Java
+
+Trabajo académico que explora cómo coordinar varios hilos en una simulación con un reloj compartido. El repositorio documenta la arquitectura, los problemas de sincronización y los resultados de distintas ejecuciones.
+
+[Ver código y documentación](https://github.com/AlexanderRosaFa/SO_Obligatorio_2026)
+
+### Mi Calendario Escolar · Aplicación web instalable
+
+Calendario semanal para organizar clases, materias y objetivos. Es una aplicación web progresiva hecha con asistencia de IA, usando JavaScript y Vite.
+
+[Probar la aplicación](https://pepe-chi-taupe.vercel.app/) · [Ver código](https://github.com/AlexanderRosaFa/Calendario-Hecho-Con-IA)
